@@ -61,3 +61,7 @@ The GitHub Actions workflow runs on pull requests to the `main` branch and perfo
   - pytest for testing
 
 Ensure all checks pass before merging PRs.
+
+## Testing the CI Pipeline
+
+To test the CI/CD pipeline, create a pull request from a feature branch.
